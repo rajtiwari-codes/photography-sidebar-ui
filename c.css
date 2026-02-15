@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+}
+
+.container{
+    background:url(photo.jpg);
+    height:100vh;
+    background-size:cover;
+}
+
+.btn1{
+    color:white;
+    font-size:50px;
+    font-weight:700px;
+    position:absolute;
+    left:14px;
+    top:0px;
+    line-height:60px;
+    z-index:2;
+    
+
+}
+.sidebar{
+    position:fixed;
+    left:-300px;
+    height: 100vh;
+    width:250px;
+    background:rgba(255,255,255,0.1);
+    box-shadow:0px 0px 8px rgba(255,255,255,0.5);
+    transition:.3s linear;
+}
+.sidebar .logo {
+    position:absolute;
+    top:0px;
+    left:0px;
+    z-index:1;
+    width:100%;
+    line-height:60px;
+    box-shadow:0px 1px 8px rgba(255,255,255,0.5);
+    height:60px;
+}
+.sidebar .logo a {
+    position: absolute;
+    left:50px;
+    
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:500;
+}
+
+.sidebar .btn2 {
+    color:gray;
+    font-size:30px;
+    line-height:60px;
+    position:absolute;
+    left:220px;
+    cursor:pointer;
+    transition:.3s linear;
+    z-index:10;
+    
+
+}
+
+.sidebar .menu{
+    position:absolute;
+    width:100%;
+    top:60px;
+}
+
+.sidebar .menu  li{
+    margin-top:5px;
+    padding:10px 15px;
+}
+.sidebar .menu span,a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+}
+
+.sidebar .menu span{
+    padding-right:10px;
+}
+.sidebar .socialmedia{
+    color:white;
+    opacity:0.5;
+    position:absolute;
+    left:70px;
+    bottom:30px;
+}
+.sidebar .socialmedia i{
+    padding:0px 5px;
+}
+#check{
+    display: none;  /*they didn't see but work*/
+}
+.sidebar .menu  li:hover{
+     box-shadow:0px 0px 8px rgba(255,255,255,0.5);
+}
+.btn1 span:hover{
+    font-size:20px;
+
+}
+.btn2 span:hover{
+    font-size:30px;
+}
+.sidebar .socialmedia:hover{
+    opacity:1;
+    transform:scale(1);
+
+}
+#check:checked ~ .sidebar{
+    left:0px;
+
+}
+#check:checked ~ .btn1 span {
+
+     display:none; 
+}
+#check:checked ~ .sidebar .btn2 span {
+    opacity:1;
+    
+}
